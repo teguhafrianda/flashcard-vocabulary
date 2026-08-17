@@ -1,2 +1,20 @@
-# flashcard-vocabulary
-"An interactive web-based flashcard app for personal vocabulary building. Features 3D flip animations, swipe gestures, spaced repetition logic, and custom word inputs."
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/b01b40b2-05da-4f03-8e36-99c58d3fa1fb
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

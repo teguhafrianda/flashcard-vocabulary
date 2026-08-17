@@ -1,0 +1,6 @@
+{
+  "name": "Flashcard Penghafal Kosakata",
+  "description": "Aplikasi flashcard interaktif untuk menghafal kosakata bahasa Inggris dengan gestur swipe 3D dan pengulangan spaced repetition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
