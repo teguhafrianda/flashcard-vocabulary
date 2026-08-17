@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🗂️ Flashcard Vocabulary Builder
 
-# Run and deploy your AI Studio app
+link : https://flashcard-vocabulary.ai.studio/
 
-This contains everything you need to run your app locally.
+Aplikasi web interaktif dan responsif yang dirancang untuk membantu menghafal kosakata baru dengan cara yang seru, praktis, dan efektif. 
 
-View your app in AI Studio: https://ai.studio/apps/b01b40b2-05da-4f03-8e36-99c58d3fa1fb
+Awalnya dibangun untuk kebutuhan personal dalam memperkaya kosakata, aplikasi ini menggunakan metode **Spaced Repetition** sederhana: kata yang belum dihafal akan terus diulang sampai benar-benar dikuasai.
 
-## Run Locally
+## ✨ Fitur Utama
 
-**Prerequisites:**  Node.js
+* **Tap to Flip:** Desain kartu 3D interaktif. Ketuk kartu untuk membaliknya dan melihat terjemahan kata.
+* **Swipe Gestures:** 
+  * 👉 **Swipe Kanan:** Menandakan Anda sudah hafal kata tersebut (kartu dihapus dari antrean).
+  * 👈 **Swipe Kiri:** Menandakan Anda belum hafal (kartu akan dimasukkan kembali ke urutan terbawah untuk diulang nanti).
+* **Custom Input:** Tambahkan daftar kosakata Anda sendiri secara langsung melalui form yang disediakan.
+* **Language Toggle:** Mode dua arah untuk membalik bagian depan kartu (English to Indonesian ATAU Indonesian to English).
+* **Mobile-Friendly:** Antarmuka responsif yang nyaman digunakan di HP maupun Desktop.
+
+## 🚀 Cara Penggunaan
+
+1. Buka aplikasi di browser Anda.
+2. Tambahkan kosakata baru yang ingin dihafal pada kolom input.
+3. Pilih mode bahasa yang diinginkan.
+4. Mulai belajar! Ketuk untuk melihat arti, *swipe* kanan jika sudah hafal, dan *swipe* kiri jika masih perlu diulang.
+
+## 🛠️ Teknologi yang Digunakan
+
+* **HTML5:** Struktur aplikasi.
+* **CSS3:** Styling, animasi rotasi 3D (*backface-visibility*), dan transisi *swipe*.
+* **Vanilla JavaScript:** Logika aplikasi, manipulasi DOM, dan penanganan *event* sentuhan (*touch events*).
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+---
+*Dibuat untuk belajar dan menghafal yang lebih menyenangkan!* 💡
